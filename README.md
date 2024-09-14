@@ -4,7 +4,7 @@
    ##
  
   <a 
-     href="https://www.youtube.com/channel/UCJUq5KbYxUjSfzxzS-eojyw" target="_blank"> 
+     href="https://www.youtube.com/@nandiixx" target="_blank"> 
    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
   <a 
      href="https://instagram.com/hernandiixx" target="_blank"> 
